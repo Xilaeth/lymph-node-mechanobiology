@@ -14,20 +14,28 @@ Starting from three-dimensional confocal laser scanning microscopy images of act
 
 The project brings together image processing, geometric reconstruction, agent-based modelling, stochastic dynamics and high-performance scientific computing.
 
-<p align="center">
-  <img src="assets/preview-2.jpg"
-       alt="Maximum-intensity projection of confocal microscopy stacks of human lymph node actin networks"
-       width="40%" />
-
-  <img src="assets/preview-1.png"
-       alt="Cross-section of the agent-based simulation during mechanical probing"
-       width="40%" />
-  <br />
-  <em>
-    <strong>Left:</strong> Confocal microscopy data of human lymph node actin structures.
-    <strong>Right:</strong> Discretised agent-based representation undergoing mechanical probing.
-  </em>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/preview-2.jpg"
+           alt="Maximum-intensity projection of confocal microscopy stacks of human lymph node actin networks"
+           width="90%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/preview-1.png"
+           alt="Cross-section of the agent-based simulation during mechanical probing"
+           width="90%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <em>Confocal microscopy data of human lymph node actin structures</em>
+    </td>
+    <td align="center">
+      <em>Discretised agent-based representation undergoing mechanical probing</em>
+    </td>
+  </tr>
+</table>
 
 ## Computational Pipeline
 
